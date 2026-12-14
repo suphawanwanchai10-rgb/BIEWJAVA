@@ -46,3 +46,10 @@ java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp out Main
 ## ภาพผลลัพธ์การทำงาน (Output)
 
 ![Coffee Shop Menu Output](assets/output.png)
+
+---
+
+## งานอื่น ๆ ใน Repository
+
+- [Lab 02: Encapsulation และ ArrayList - ระบบตะกร้าสั่งซื้อ (Order Cart)](lab02/README.md) (`lab02/`)
+
